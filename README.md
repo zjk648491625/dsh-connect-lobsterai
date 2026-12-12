@@ -38,7 +38,7 @@ Copy the plugin directory into the profile's `node_modules` — for the desktop 
 `%USERPROFILE%\.dsh\profiles\desktop\node_modules\dsh-connect-lobsterai` — or let the CLI do it:
 
 ```powershell
-dsh plugin --profile desktop add "D:\path\to\dsh-connect-lobsterai"
+dsh plugin --profile desktop add "<你的插件源码目录>/dsh-connect-lobsterai"
 ```
 
 Restart DeepSeek Harness (or reload the plugins) afterwards. The provider appears under
@@ -47,7 +47,7 @@ Restart DeepSeek Harness (or reload the plugins) afterwards. The provider appear
 ### From npm
 
 ```powershell
-dsh plugin --profile desktop add dsh-connect-lobsterai
+dsh plugin --profile desktop add @zjk01/dsh-connect-lobsterai
 ```
 
 ## Usage

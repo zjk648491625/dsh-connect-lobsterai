@@ -38,7 +38,7 @@
 `%USERPROFILE%\.dsh\profiles\desktop\node_modules\dsh-connect-lobsterai`，或者交给命令行：
 
 ```powershell
-dsh plugin --profile desktop add "D:\path\to\dsh-connect-lobsterai"
+dsh plugin --profile desktop add "<你的插件源码目录>/dsh-connect-lobsterai"
 ```
 
 之后重启 DeepSeek Harness（或重新加载插件）。provider 会以 `LobsterAI · 套餐`
@@ -47,7 +47,7 @@ dsh plugin --profile desktop add "D:\path\to\dsh-connect-lobsterai"
 ### 从 npm 安装
 
 ```powershell
-dsh plugin --profile desktop add dsh-connect-lobsterai
+dsh plugin --profile desktop add @zjk01/dsh-connect-lobsterai
 ```
 
 ## 使用
