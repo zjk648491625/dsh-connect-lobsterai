@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Connect LobsterAI",
+    "description": "把本机已登录的 LobsterAI 客户端的套餐模型接入 DeepSeek Harness：动态模型目录、积分余额、每日签到，以及输入框里的积分读数。"
+  }
+}
