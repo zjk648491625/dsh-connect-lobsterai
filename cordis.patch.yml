@@ -3,4 +3,4 @@
 # separate login flow is started and no environment variable is required.
 - insert:
     - id: llm-lobsterai
-      name: dsh-connect-lobsterai
+      name: '@zjk01/dsh-connect-lobsterai'
