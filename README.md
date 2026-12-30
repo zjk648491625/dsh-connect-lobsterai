@@ -15,6 +15,7 @@ The plugin reads the account that the LobsterAI client has already logged in, re
 - **Daily check-in** — claim the daily credit reward (100 credits per day) from the plugin card, manually or automatically.
 - **Automatic token renewal** — the access token is refreshed silently before it expires, so the provider keeps working for months.
 - **Privacy first** — the client database is opened read-only, the plugin writes only its own state file, and its HTTP routes are reachable from this machine only.
+- **Image input** — `multimodal` models declare `input: ["text","image"]`; the host attachment service is passed to PiAiAdapter lazily via `resolveAttachments` / `resolveImageAccess`, and images pass through the compat layer unchanged to the LobsterAI server.
 
 ## Requirements
 

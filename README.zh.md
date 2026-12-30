@@ -15,6 +15,7 @@
 - **每日签到** —— 在插件卡片里领取每日积分奖励（每天 100 积分），可手动，也可自动。
 - **自动续期** —— 访问令牌到期前自动静默刷新，provider 可以稳定用上几个月。
 - **隐私优先** —— 客户端数据库只读打开，插件只写自己的状态文件，本机 HTTP 路由不对外暴露。
+- **图片输入** —— `multimodal` 模型声明 `input: ["text","image"]`；宿主附件服务经 `resolveAttachments` / `resolveImageAccess`（惰性读取）透传给 PiAiAdapter，图片经兼容层原样发送给 LobsterAI 服务端。
 
 ## 前置条件
 
